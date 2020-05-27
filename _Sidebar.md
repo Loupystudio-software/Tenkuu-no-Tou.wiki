@@ -1,0 +1,1 @@
+* [Store page](https://loupystudio-software.itch.io/tenkuu-no-tou)
