@@ -4,8 +4,9 @@ Welcome to the Tenkū no Tō wiki!
 * Exploration
 * NPC interaction
 * Quests & chapters
+* Side-stories
 * Combat mechanics
-* Real-time world
+* Real-time world & events
 * Minigames
 
 # The Lore
@@ -20,3 +21,5 @@ Welcome to the Tenkū no Tō wiki!
 * The Tower
 * The skies
 * Interesting places
+* Underworld
+* Gaterealm
